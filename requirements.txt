@@ -1,0 +1,5 @@
+# Orbit Wars bot — runtime dependencies.
+# The bot itself only needs torch + the standard library;
+# pytest is required only for running tests/test_smoke.py.
+torch>=2.0
+pytest>=7.0
